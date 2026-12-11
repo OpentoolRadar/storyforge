@@ -1,0 +1,39 @@
+# Build artifacts
+/target/
+/dist/
+/build/
+/out/
+*.log
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Local databases & campaign runtime state
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.keystore
+secrets/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
